@@ -1,3 +1,7 @@
+## 0.1.1
+
+- Widen Dart SDK constraint to `>=3.0.0 <4.0.0` (was `^3.11.5`) so the package works on older Flutter releases. No API changes.
+
 ## 0.1.0
 
 Initial release. iOS only.

@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'flutter_home_widget'
-  s.version          = '0.1.0'
+  s.version          = '0.1.1'
   s.summary          = 'iOS home-screen widget bridge for Flutter with App Group sync, deep-link callbacks, and device-lock state.'
   s.description      = <<-DESC
 A Flutter plugin for iOS home-screen widgets: App Group UserDefaults sync,

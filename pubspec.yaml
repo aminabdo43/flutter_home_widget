@@ -1,12 +1,12 @@
 name: flutter_home_widget
 description: A Flutter plugin for iOS home-screen widgets with App Group data sync, widget reload, deep-link callbacks, and device-lock state.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/aminabdo43/flutter_home_widget
 repository: https://github.com/aminabdo43/flutter_home_widget
 issue_tracker: https://github.com/aminabdo43/flutter_home_widget/issues
 
 environment:
-  sdk: ^3.11.5
+  sdk: '>=3.0.0 <4.0.0'
   flutter: '>=3.3.0'
 
 dependencies:

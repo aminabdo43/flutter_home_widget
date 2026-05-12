@@ -48,7 +48,7 @@ class MethodChannelFlutterHomeWidget extends FlutterHomeWidgetPlatform {
   @override
   Future<bool> reloadWidget({String? iOSName}) async {
     final result = await methodChannel.invokeMethod<bool>('reloadWidget', {
-      'iOSName': ?iOSName,
+      if (iOSName != null) 'iOSName': iOSName,
     });
     return result ?? false;
   }
